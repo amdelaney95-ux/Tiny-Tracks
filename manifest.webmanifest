@@ -2,7 +2,6 @@
   "name": "Tiny Tracks",
   "short_name": "Tiny Tracks",
   "description": "Draw railway tracks, solve puzzles and drive your train through eight worlds.",
-  "id": "./",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

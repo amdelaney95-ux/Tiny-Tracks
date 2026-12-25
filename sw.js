@@ -1,7 +1,7 @@
 // Precache each complete release. Never remove caches belonging to another game.
 const slug = 'tiny-tracks';
 const prefix = 'shelf-pwa-' + slug + '-';
-const name = prefix + '76a2641cc0c075b2';
+const name = prefix + '76a2641cc0c075b2-identity-1';
 const url = file => new URL(file, self.registration.scope).href;
 const entry = url('index.html');
 const files = ['manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png'].map(url);
